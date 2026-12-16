@@ -36,16 +36,6 @@ Can a coding agent repair scientific software while preserving units, coordinate
   </a>
 </p>
 
-## Release history and reproducibility
-
-We obtained the results reported in our paper and on the original leaderboard using our internal evaluation pipeline. We subsequently released the v0.1.x public preview to help others evaluate agents and reproduce our experiments.
-
-Version 0.2.0 improves task packaging, verifier reliability, execution isolation, and reproducibility. It retains all 119 tasks and the same [91-task ablation subset](selections/science-91.json), with targeted corrections to task materials and evaluation logic.
-
-Historical results are preserved as originally reported. When reporting new results, please record the release version, the task IDs, and the environment and verifier image digests. See the [release notes and migration guide](RELEASE_NOTES.md) for changes since the preview.
-
-The original preview is archived on the [GitHub v0.1.x branch](https://github.com/OpenMOSS/SWE-bench-Science/tree/v0.1.x) and the [Hugging Face v0.1.x branch](https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science/tree/v0.1.x). For historical runs, use the same version on both platforms.
-
 ## Start here
 
 **Release v0.2.0**
@@ -151,3 +141,13 @@ The [release checklist](docs/release-checklist.md) records how to confirm the ca
 ## Data, licensing and attribution
 
 The [MIT license](LICENSE) covers project-owned tooling and documentation. Task snapshots, papers, fixtures and dependencies retain their own terms. See [NOTICE.md](NOTICE.md) and each task's material records. The solver has no access to held-out checks during standard evaluation. Recipients of a verifier image can inspect it. Reference patches, raw trajectories and maintainer-only records are excluded from the distribution.
+
+## Release history and reproducibility
+
+We obtained the results reported in our paper and on the original leaderboard using our internal evaluation pipeline. We subsequently released the v0.1.x public preview to help others evaluate agents and reproduce our experiments.
+
+Version 0.2.0 improves task packaging, verifier reliability, execution isolation, and reproducibility. It retains all 119 tasks and the same [91-task ablation subset](selections/science-91.json), with targeted corrections to task materials and evaluation logic.
+
+Historical results are preserved as originally reported. When reporting new results, please record the release version, the task IDs, and the environment and verifier image digests. See the [release notes and migration guide](RELEASE_NOTES.md) for changes since the preview.
+
+The original preview is archived on the [GitHub v0.1.x branch](https://github.com/OpenMOSS/SWE-bench-Science/tree/v0.1.x) and the [Hugging Face v0.1.x branch](https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science/tree/v0.1.x). For historical runs, use the same version on both platforms.
