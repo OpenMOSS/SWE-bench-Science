@@ -1,0 +1,51 @@
+schema_version = "1.4"
+artifacts = [ "/logs/artifacts",]
+
+[task]
+name = "openmoss/swe-bench-science-057"
+version = "0.2.0"
+description = "Investigate a periodic trajectory-processing anomaly"
+authors = []
+keywords = [ "scientific-computing", "software-engineering",]
+
+[metadata]
+task_id = "057"
+language = "python"
+base_commit_hash = "b963d4f01290fef66cca714e4a53f4891096b69a"
+network_profile = "docker-compose-none-local-only"
+baseline_tree = "f750ffbe71c6f859f28c653ea2deb2ccd9c91064"
+public_payload_sha256 = "ae931a8b0a27f70cacfe75942d1976f9e9411e756781a5737de6c8c65a2a1305"
+science_knowledge_ablation = true
+
+[agent]
+user = "solver"
+timeout_sec = 7200.0
+
+[environment]
+docker_image = "swe-science-v0.2.0-environment:057"
+os = "linux"
+cpus = 2
+memory_mb = 8192
+storage_mb = 20480
+workdir = "/app/task_057"
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 1800.0
+[[verifier.collect]]
+command = "#!/bin/sh\nset -eu\numask 077\ncd /app/task_057\nartifacts=/logs/artifacts\ntest -d \"$artifacts\" && test ! -L \"$artifacts\"\noutput=\"$artifacts/model.patch\"\nrm -f -- \"$output\"\ntest -z \"$(find \"$artifacts\" -mindepth 1 -maxdepth 1 -print -quit)\"\ntmp=$(mktemp -d \"$artifacts/.collect.XXXXXXXX\")\ntrap 'rm -rf -- \"$tmp\"' EXIT\ntest \"$(id -u)\" -eq 64000\nexport GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null\n# Read the frozen image tree even if the solver committed its edits.\nbase=f750ffbe71c6f859f28c653ea2deb2ccd9c91064\n# Include explicitly staged or committed additions, even under an upstream\n# ignore rule. Re-read the worktree to retain later, uncommitted changes.\ngit -c core.fsmonitor=false diff --cached --name-only -z --no-renames \\\n    --no-ext-diff --no-textconv \"$base\" -- source/ ':(exclude)source/build/' ':(exclude)source/dist/' ':(exclude)source/.eggs/' ':(exclude)*.so' ':(exclude)*.so.[0-9]*' ':(exclude)*.o' ':(exclude)*.a' ':(exclude)*.dll' ':(exclude)*.pyd' ':(exclude)*.dylib' ':(exclude,literal)source/mdtraj/core/lib/center.h' ':(exclude,literal)source/mdtraj/core/lib/theobald_rmsd.h' ':(exclude,literal)source/mdtraj/formats/dcd/dcd.c' ':(exclude,literal)source/mdtraj/formats/dtr/dtr.cpp' ':(exclude,literal)source/mdtraj/formats/xtc/trr.c' ':(exclude,literal)source/mdtraj/formats/xtc/xtc.c' ':(exclude,literal)source/mdtraj/geometry/drid.cpp' ':(exclude,literal)source/mdtraj/geometry/neighborlist.cpp' ':(exclude,literal)source/mdtraj/geometry/neighbors.cpp' ':(exclude,literal)source/mdtraj/geometry/src/_geometry.cpp' ':(exclude,literal)source/mdtraj/rmsd/_lprmsd.cpp' ':(exclude,literal)source/mdtraj/rmsd/_rmsd.cpp' >\"$tmp/paths\"\nexport GIT_INDEX_FILE=\"$tmp/index\"\ngit read-tree \"$base\"\n# Refresh ordinary tracked and untracked edits in a scratch index. Git's\n# ls-files --modified --others combination does not reliably report edits.\ngit -c core.fsmonitor=false -c core.hooksPath=/dev/null add -A -- source/\n# Some upstream projects ignore every new C source and header. Restore new\n# source paths from the worktree, including work already staged or committed.\n# The final diff still omits only the task's declared generated paths.\ngit -c core.fsmonitor=false ls-files -z --others --ignored --exclude-standard -- \\\n    'source/*.c' 'source/*.cpp' 'source/*.h' 'source/*.cc' 'source/*.hpp' \\\n    'source/*.cxx' 'source/*.hxx' 'source/*.pyx' 'source/*.pxd' 'source/*.pxi' \\\n    ':(exclude)**/build/**' ':(exclude)**/dist/**' ':(exclude)**/.eggs/**' \\\n    ':(exclude)**/.venv/**' ':(exclude)**/.tox/**' ':(exclude)source/build/' ':(exclude)source/dist/' ':(exclude)source/.eggs/' ':(exclude)*.so' ':(exclude)*.so.[0-9]*' ':(exclude)*.o' ':(exclude)*.a' ':(exclude)*.dll' ':(exclude)*.pyd' ':(exclude)*.dylib' ':(exclude,literal)source/mdtraj/core/lib/center.h' ':(exclude,literal)source/mdtraj/core/lib/theobald_rmsd.h' ':(exclude,literal)source/mdtraj/formats/dcd/dcd.c' ':(exclude,literal)source/mdtraj/formats/dtr/dtr.cpp' ':(exclude,literal)source/mdtraj/formats/xtc/trr.c' ':(exclude,literal)source/mdtraj/formats/xtc/xtc.c' ':(exclude,literal)source/mdtraj/geometry/drid.cpp' ':(exclude,literal)source/mdtraj/geometry/neighborlist.cpp' ':(exclude,literal)source/mdtraj/geometry/neighbors.cpp' ':(exclude,literal)source/mdtraj/geometry/src/_geometry.cpp' ':(exclude,literal)source/mdtraj/rmsd/_lprmsd.cpp' ':(exclude,literal)source/mdtraj/rmsd/_rmsd.cpp' >>\"$tmp/paths\"\nif test -s \"$tmp/paths\"; then\n    git -c core.fsmonitor=false -c core.hooksPath=/dev/null update-index --add --remove -z --stdin <\"$tmp/paths\"\nfi\ngit -c core.fsmonitor=false diff --cached --binary --no-ext-diff --no-textconv --no-renames \"$base\" -- source/ ':(exclude)source/build/' ':(exclude)source/dist/' ':(exclude)source/.eggs/' ':(exclude)*.so' ':(exclude)*.so.[0-9]*' ':(exclude)*.o' ':(exclude)*.a' ':(exclude)*.dll' ':(exclude)*.pyd' ':(exclude)*.dylib' ':(exclude,literal)source/mdtraj/core/lib/center.h' ':(exclude,literal)source/mdtraj/core/lib/theobald_rmsd.h' ':(exclude,literal)source/mdtraj/formats/dcd/dcd.c' ':(exclude,literal)source/mdtraj/formats/dtr/dtr.cpp' ':(exclude,literal)source/mdtraj/formats/xtc/trr.c' ':(exclude,literal)source/mdtraj/formats/xtc/xtc.c' ':(exclude,literal)source/mdtraj/geometry/drid.cpp' ':(exclude,literal)source/mdtraj/geometry/neighborlist.cpp' ':(exclude,literal)source/mdtraj/geometry/neighbors.cpp' ':(exclude,literal)source/mdtraj/geometry/src/_geometry.cpp' ':(exclude,literal)source/mdtraj/rmsd/_lprmsd.cpp' ':(exclude,literal)source/mdtraj/rmsd/_rmsd.cpp' >\"$tmp/patch\"\ntest \"$(wc -c < \"$tmp/patch\")\" -le 134217728\nmv -- \"$tmp/patch\" \"$output\"\n"
+timeout_sec = 180.0
+user = "solver"
+
+[environment.env]
+ASCIINEMA_INSTALL_ID = "offline"
+ASCIINEMA_CONFIG_HOME = "/etc/asciinema"
+
+[verifier.environment]
+docker_image = "swe-science-v0.2.0-verifier:057"
+os = "linux"
+cpus = 2
+memory_mb = 8192
+storage_mb = 20480
+workdir = "/tests"

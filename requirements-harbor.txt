@@ -1,0 +1,8 @@
+# Validated together on Linux amd64 with CPython 3.12.
+# Install in an independent virtual environment.
+-c constraints-harbor.txt
+harbor==0.28.0
+toml==0.10.2
+# Local preparation creates searchable copies of hash-checked PDFs.
+pypdf==6.10.2
+requests==2.34.2

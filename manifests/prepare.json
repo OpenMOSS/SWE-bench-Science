@@ -1,0 +1,496 @@
+{
+  "recipe_sha256": "20e3df6090a4eed27fb40fb96d259e8098555b9636a241ae15a6328d3a878387",
+  "tasks": {
+    "003": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/dpdata/tree/4d8048b51ee0cc00caa4854844c28b7f892fd908"
+      ],
+      "terms": []
+    },
+    "004": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/arq5x/bedtools2/tree/0f45761e8ef6ffc093f649b0145788577a62ed33"
+      ],
+      "terms": []
+    },
+    "006": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/arq5x/bedtools2/tree/ac6b252a3a6df2498757d76190b2b164cc591453"
+      ],
+      "terms": []
+    },
+    "019": {
+      "local_assembly": true,
+      "reason": "The repository ships a VIB academic license. Sections 2, 7, 8 and 10 address internal use, copies, transfers and modifications. The definition names SCENIC+, so the scope for this pycisTopic snapshot needs confirmation.",
+      "requires_authorization": true,
+      "review": "Confirm applicability of the VIB terms and obtain the necessary permission for copies, modifications, third-party processing and distribution before proceeding.",
+      "source_urls": [
+        "https://github.com/aertslab/pycisTopic/tree/cb5f54111d2affd89ad732c20c14dab6138026f0"
+      ],
+      "terms": [
+        "https://github.com/aertslab/pycisTopic/blob/cb5f54111d2affd89ad732c20c14dab6138026f0/LICENSE.txt"
+      ]
+    },
+    "020": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/deepmd-kit/tree/44f44acb2b9a56f55609ec7f0594d9b6fa01cb92"
+      ],
+      "terms": []
+    },
+    "021": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/dpti/tree/9d90fd83c1eec85b7e204bb87f281df0b592623a"
+      ],
+      "terms": []
+    },
+    "023": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/MDAnalysis/mdanalysis/tree/2acd594449c02c2a354b07291031d89b50b52186"
+      ],
+      "terms": []
+    },
+    "026": {
+      "local_assembly": true,
+      "reason": "The non-commercial selection applies to the NCAR reference material. MetPy is BSD-3-Clause.",
+      "requires_authorization": false,
+      "review": "Confirm rights to redistribute the WRF v4 technical note and text extraction for the intended audience.",
+      "source_urls": [
+        "https://www2.mmm.ucar.edu/wrf/users/docs/technote/v4_technote.pdf"
+      ],
+      "terms": [
+        "https://www.ucar.edu/terms-of-use/website"
+      ]
+    },
+    "030": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/materialsproject/pymatgen/tree/585bb673c4aa222669c4b0d72ffeec3dbf092630"
+      ],
+      "terms": []
+    },
+    "032": {
+      "local_assembly": true,
+      "reason": "The bundled OpenMM licenses include LGPL components. The task retains scientific inputs with separate provenance. Prepare local copies only after checking the original terms for the GROMACS reference material.",
+      "requires_authorization": false,
+      "review": "Obtain terms for the original OpenMM peptide topology, coordinates and parameters. The published article license does not cover the files. Check the GROMACS manual separately from the code license.",
+      "source_urls": [
+        "https://github.com/openmm/openmm/tree/f52f568058c84ddf445e0478366d78ceb6495297",
+        "https://manual.gromacs.org/2026.3/reference-manual/topologies/parameter-files.html",
+        "https://manual.gromacs.org/2026.3/reference-manual/topologies/topology-file-formats.html",
+        "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1005659&type=printable"
+      ],
+      "terms": [
+        "https://docs.openmm.org/latest/userguide/library/01_introduction.html#license"
+      ]
+    },
+    "033": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the PySCF preprints.",
+      "requires_authorization": false,
+      "review": "The PySCF software license does not cover the preprints or third-party illustrations.",
+      "source_urls": [
+        "https://arxiv.org/pdf/1707.07114v1",
+        "https://arxiv.org/pdf/2002.12531v2",
+        "https://arxiv.org/pdf/1701.08223v2"
+      ],
+      "terms": []
+    },
+    "035": {
+      "local_assembly": true,
+      "reason": "The solver code and the report are separate works. The report is retained for authorized local verification.",
+      "requires_authorization": false,
+      "review": "Confirm redistribution rights for the specific LLNL scan and text extraction. The NASA catalogue identifies an alternate scan for public use.",
+      "source_urls": [
+        "https://computing.llnl.gov/sites/default/files/ODEPACK_pub2_u113855.pdf"
+      ],
+      "terms": [
+        "https://ntrs.nasa.gov/citations/19940030753"
+      ]
+    },
+    "037": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for DICOM PS3.3.",
+      "requires_authorization": false,
+      "review": "Use the published DICOM PS3.3 chapters under NEMA terms. Supplement 49 stays a citation.",
+      "source_urls": [
+        "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.7.6.2.html",
+        "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.7.6.17.html",
+        "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.7.6.16.html"
+      ],
+      "terms": [
+        "https://www.dicomstandard.org/current"
+      ]
+    },
+    "039": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the Landlab framework paper.",
+      "requires_authorization": false,
+      "review": "Figure 1(d) has separate rights outside CC BY 4.0. Leave the full PDF with the publisher.",
+      "source_urls": [
+        "https://esurf.copernicus.org/articles/8/379/2020/esurf-8-379-2020.pdf"
+      ],
+      "terms": [
+        "https://doi.org/10.5194/esurf-8-379-2020"
+      ]
+    },
+    "044": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the data derived from Chen et al..",
+      "requires_authorization": false,
+      "review": "Check the two LGM50 OCP curves separately. The cited article license does not establish the status of the derived numerical data.",
+      "source_urls": [
+        "https://github.com/pybamm-team/PyBaMM/tree/a42d7a92dd9a2c63240c8ccb6f240e5c3c42de46"
+      ],
+      "terms": [
+        "https://doi.org/10.1149/1945-7111/ab9050"
+      ]
+    },
+    "046": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the two cross-spectrum preprints.",
+      "requires_authorization": false,
+      "review": "Preprint access carries no separate grant to redistribute the article or its figures.",
+      "source_urls": [
+        "https://arxiv.org/pdf/1909.01385v1",
+        "https://arxiv.org/pdf/astro-ph/9610257v1"
+      ],
+      "terms": []
+    },
+    "055": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the SpectRes preprint.",
+      "requires_authorization": false,
+      "review": "The original preprint contains the figures. Check the submission terms before reuse.",
+      "source_urls": [
+        "https://arxiv.org/pdf/1705.05165v1"
+      ],
+      "terms": []
+    },
+    "057": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/mdtraj/mdtraj/tree/b963d4f01290fef66cca714e4a53f4891096b69a"
+      ],
+      "terms": []
+    },
+    "058": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/openmc-dev/openmc/tree/97e04c464a279500bc740a1151fef5c629796e89"
+      ],
+      "terms": []
+    },
+    "061": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the WCS article.",
+      "requires_authorization": false,
+      "review": "Author-hosted WCS Paper II. The EHT article license is separate.",
+      "source_urls": [
+        "https://www.aoc.nrao.edu/~egreisen/AnAII.pdf"
+      ],
+      "terms": []
+    },
+    "062": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/materialsproject/atomate2/tree/95b15d576f47923e1f200c0894915a8f46675291"
+      ],
+      "terms": []
+    },
+    "064": {
+      "local_assembly": true,
+      "reason": "The source includes an LGPL module. The original calculation logs have no verified blanket redistribution grant.",
+      "requires_authorization": false,
+      "review": "Review redistribution of the original ORCA input and calculation outputs, including verifier-side copies.",
+      "source_urls": [
+        "https://github.com/cclib/cclib/tree/53186f233d33f2a8aa4895f75457c38f2b14248a",
+        "https://github.com/cclib/cclib-data/tree/fe0f0f7fa4a36e3693a6ec36c5ce6250627bd7cf"
+      ],
+      "terms": []
+    },
+    "065": {
+      "local_assembly": true,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license. Prepare local copies only after checking the original terms for the SPLASH preprint.",
+      "requires_authorization": false,
+      "review": "SPLASH preprint. The yt software license is separate.",
+      "source_urls": [
+        "https://arxiv.org/pdf/0709.0832v1"
+      ],
+      "terms": []
+    },
+    "066": {
+      "local_assembly": true,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations. Prepare local copies only after checking the original terms for the CF documents.",
+      "requires_authorization": false,
+      "review": "Review the CF standards and the separate Iris source license.",
+      "source_urls": [
+        "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.10/cf-conventions.html",
+        "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.9/cf-conventions.html"
+      ],
+      "terms": []
+    },
+    "067": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/Ouranosinc/xclim/tree/d1e654cf59a5d5761f5586bca1102a1590ae6e32"
+      ],
+      "terms": []
+    },
+    "068": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the VCF specifications.",
+      "requires_authorization": false,
+      "review": "The specifications have separate provenance from HTSlib. Check the original documents before reuse.",
+      "source_urls": [
+        "https://github.com/samtools/hts-specs/tree/510c107ba89aa13113818c9e4fa3071283cb7f7b"
+      ],
+      "terms": []
+    },
+    "071": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/silx-kit/pyFAI/tree/3a7adedc45c9a94585ec19bbd4622ac9f483ab9c"
+      ],
+      "terms": []
+    },
+    "074": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/DeePTB/tree/e365079ea71190aaa0dc96d22253d3888c47abf9"
+      ],
+      "terms": []
+    },
+    "075": {
+      "local_assembly": true,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations. Prepare local copies only after checking the original terms for the DP Compress preprint.",
+      "requires_authorization": false,
+      "review": "The DP Compress preprint is separate from the software.",
+      "source_urls": [
+        "https://arxiv.org/pdf/2107.02103v3"
+      ],
+      "terms": []
+    },
+    "082": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/dpgen/tree/02a442c6bd7da9b5b2c9f958d3a103f5d6cd2a27"
+      ],
+      "terms": []
+    },
+    "083": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/reacnetgenerator/tree/37b0bef6fd9d5945f1b752ac82d4f8564728cd8b"
+      ],
+      "terms": []
+    },
+    "084": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/dpdata/tree/80abfc5037876c0e883dcb58cd96521397e3fe36"
+      ],
+      "terms": []
+    },
+    "085": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/dftbplus/dftbplus/tree/d4da8c5027b643291f3a6295efd4340ce79d6a36"
+      ],
+      "terms": []
+    },
+    "086": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/materialyzeai/matgl/tree/02b415ba8bb25244bc5e3ad970491f0fbbea0292"
+      ],
+      "terms": []
+    },
+    "089": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/cclib/cclib/tree/6ba33bdd48bf336a81400147d2870323b241e457"
+      ],
+      "terms": []
+    },
+    "091": {
+      "local_assembly": false,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/materialsproject/pymatgen-core/tree/c8cfee71f3ce5d92c5b5f6ca3d363f8f3a9f4495"
+      ],
+      "terms": []
+    },
+    "094": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the magnetic space-group database.",
+      "requires_authorization": false,
+      "review": "The upstream permission credit in maggroups.py does not establish general onward distribution rights for the database.",
+      "source_urls": [
+        "https://github.com/materialsproject/pymatgen/tree/ab97479e8da696b33f02cd140fdd16956600f94a"
+      ],
+      "terms": [
+        "https://github.com/materialsproject/pymatgen/blob/ab97479e8da696b33f02cd140fdd16956600f94a/pymatgen/symmetry/maggroups.py"
+      ]
+    },
+    "096": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/CLIMADA-project/climada_python/tree/104dfdb64ed00fce6c49a5d67be371f4fca016dd"
+      ],
+      "terms": []
+    },
+    "097": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/deepmodeling/deepmd-kit/tree/6c3b985cbc6e2dec51976a20ae51214186c693b5"
+      ],
+      "terms": []
+    },
+    "098": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/pytroll/satpy/tree/0ef189634030bda38bd069de30b60f8769995050"
+      ],
+      "terms": []
+    },
+    "100": {
+      "local_assembly": true,
+      "reason": "The repository license and package metadata differ. Library data and runtime tables have separate notices.",
+      "requires_authorization": false,
+      "review": "Resolve the code license conflict and review the topology and parameter sources before redistribution.",
+      "source_urls": [
+        "https://github.com/DCoupry/autografs/tree/c2f22341f2b1eb2f619b76534cf4abe2e5e6b3a3"
+      ],
+      "terms": [
+        "https://github.com/DCoupry/autografs/blob/c2f22341f2b1eb2f619b76534cf4abe2e5e6b3a3/LICENSE.txt"
+      ]
+    },
+    "101": {
+      "local_assembly": true,
+      "reason": "The parameter curves are attributed to a CC BY-NC-ND article. The source code is BSD-3-Clause.",
+      "requires_authorization": false,
+      "review": "Confirm reuse of the two derived LGM50 parameter curves separately from the article.",
+      "source_urls": [
+        "https://github.com/pybamm-team/PyBaMM/tree/1e9fbcea25b78a0a633face62b077dae1f92bf62"
+      ],
+      "terms": [
+        "https://doi.org/10.1149/1945-7111/ab9050"
+      ]
+    },
+    "102": {
+      "local_assembly": true,
+      "reason": "The Apache-2.0 source license does not establish rights in every retained parameter or workflow input.",
+      "requires_authorization": false,
+      "review": "Resolve rights to retained 2016H66 and topology inputs independently of the software license.",
+      "source_urls": [
+        "https://github.com/marrink-lab/polyply_1.0/tree/160e9707d844ad1b108e1d8184152050d16088a0"
+      ],
+      "terms": []
+    },
+    "106": {
+      "local_assembly": true,
+      "reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license. Prepare local copies only after checking the original terms for the MAPC README.",
+      "requires_authorization": false,
+      "review": "The pinned MAPC README has no verified reusable license. Review separately from MAP4.",
+      "source_urls": [
+        "https://github.com/markusorsi/mapchiral/tree/f7b1032e501d3f26ac1f8bd211cab6278a524957"
+      ],
+      "terms": []
+    },
+    "113": {
+      "local_assembly": true,
+      "reason": "Prepare local copies only after checking the original terms for the solar position report.",
+      "requires_authorization": false,
+      "review": "NREL/TP-560-34302 is separate from the pvlib source license and the open JOSS article. No SPA C implementation is supplied.",
+      "source_urls": [
+        "https://docs.nlr.gov/docs/fy08osti/34302.pdf"
+      ],
+      "terms": []
+    },
+    "118": {
+      "local_assembly": false,
+      "reason": "The source or accompanying manual carries GPL-family terms. Review the applicable notices and source obligations.",
+      "requires_authorization": false,
+      "review": "",
+      "source_urls": [
+        "https://github.com/tblite/tblite/tree/2201589812172b25c515ad502c3607d1e2c65a92"
+      ],
+      "terms": []
+    }
+  },
+  "version": "0.2.0"
+}

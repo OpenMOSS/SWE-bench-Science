@@ -1,0 +1,101 @@
+{
+  "agent_cli": {
+    "claude": "2.1.221",
+    "codex": "0.144.5"
+  },
+  "agent_network": "harbor-inference-only",
+  "agent_timeout_sec": 5400,
+  "base_commit": "ac6b252a3a6df2498757d76190b2b164cc591453",
+  "baseline_revision": "982a16b3696e06c3ca4b0e355dfe24d5cc55c8d0",
+  "build_directories": [],
+  "citation_groups": 1,
+  "collector_sha256": "0643ea1aef2085fa575764a6dae5b44e9732214135575e6143c3b57b074f27dc",
+  "component_licenses": [
+    "GPL-2.0",
+    "LGPL-2.1-or-later",
+    "MIT AND BSD-3-Clause"
+  ],
+  "contract_sha256": "1a122d848c981a3bc56a5dbdd760b51333cdc86bb4ee88134f769e6472161532",
+  "domain": "genomics-interval-statistics",
+  "editable_roots": [
+    "source/"
+  ],
+  "environment_image_digest": "sha256:bd318de51441e7686f18b945c952edaa0ac51e8c6805e114fc1a8fdb57a94bae",
+  "environment_image_id": "sha256:ca3b84a60095d5887e3ba698ecea2f4906f39e8e6f4dd842af62ebd39dcb70f6",
+  "environment_oci_ref": "environment-006",
+  "excluded_material_groups": 0,
+  "expected_count": 13,
+  "generated": [
+    "source/src/utils/htslib/config.h",
+    "source/src/utils/htslib/version.h",
+    "source/src/utils/version/version_git.h"
+  ],
+  "gpl_family": true,
+  "harbor_version": "0.28.0",
+  "image_platform": "linux/amd64",
+  "instruction_sha256": "3552e9c6504c27cb11566c0604dda22f135403dd704928a11c6de12363678424",
+  "language": "c++",
+  "license_gate": "gpl-family",
+  "license_source": "source/LICENSE",
+  "lock_sha256": "dbbbe824c46c8f82d52146ee16496dd1bf39666ac14cc757dd8aab5a9b4ec6dc",
+  "material_license": "MIT",
+  "material_license_source": "MATERIALS.json",
+  "material_licenses": [
+    "MIT"
+  ],
+  "material_restricted": false,
+  "materials_gate": false,
+  "materials_manifest_sha256": "ac09825183b19cd40c0217bd592587824e7b6f27ae53c198960ba38dd4b9a25f",
+  "materials_provenance": "MATERIALS_LICENSES.md",
+  "offline_profile": "docker-none",
+  "packages_profile": "core",
+  "prebuilt_files": {},
+  "private_suite_sha256": "0e4cfb8ed175b815d458d8e7eb5f1f3e9d663b47c5e9c28deb65a7d27c95be99",
+  "profile": "with_auxiliary",
+  "public_file_count": 1045,
+  "public_payload_sha256": "c56009d4440c34f2d8ab72bb2b801a059dc04cc02eeb9b83a30b7b742e7d6fb0",
+  "python_version": "3.11",
+  "redistribution_status": "opt-in",
+  "release_hold": "",
+  "release_id": "006",
+  "report_profile": "isolated-pytest",
+  "repository_url": "https://github.com/arq5x/bedtools2",
+  "resources": {
+    "cpus": 2,
+    "memory_mb": 8192,
+    "storage_mb": 20480
+  },
+  "restricted_license": true,
+  "restricted_reason": "A retained component has GPL or LGPL terms or a conflicting notice. Review the component and its source obligations separately from the primary project license.",
+  "runtime": "Docker Compose with Harbor 0.28.0",
+  "sbom_sha256": "01acf76a3548ade96dc56d8ce10a8710c7dbefa189cb5276175630013972a27b",
+  "science_knowledge_ablation": true,
+  "score_mode": "private_only",
+  "source_build": "",
+  "source_kind": "pinned snapshot or excerpt",
+  "source_license": "MIT",
+  "source_test_file_count": 1,
+  "status": "published",
+  "task_path": "tasks/task_006",
+  "terminal_sha256": "788879f45e761119efde5ec1170403feb897ad75125a95f0df9959c3b040689f",
+  "test_inventory_sha256": "6357b7d1ad006177d55c14f88d3c2793b7a2db04148819459ecb24c27d11ae8e",
+  "title": "Repair inconsistent genomic interval enrichment counts",
+  "tree": "91cc413f855279da032b65f97c1c97c512ce7af1",
+  "upstream_notices": [
+    {
+      "git_blob": "6dc87865d2e0d6a45470ea66a2ddc2cb53701ba4",
+      "local_sha256": "0e44360fb7c5f08f49575e8de98606a10a9bc3e785e2c65cbef63e676190c86d",
+      "match": "exact",
+      "path": "source/LICENSE",
+      "sha256": "0e44360fb7c5f08f49575e8de98606a10a9bc3e785e2c65cbef63e676190c86d",
+      "size": 1082,
+      "source": "https://github.com/arq5x/bedtools2/blob/ac6b252a3a6df2498757d76190b2b164cc591453/LICENSE"
+    }
+  ],
+  "verifier_image_digest": "sha256:cd7d5a96599790154763b6b671f268d846dcaf942b31071795eb60efc5bb92ce",
+  "verifier_image_id": "sha256:ff4cd5c1de14139747580cf846c88100c20d4ff75118a232f1d9040b93c4fcd9",
+  "verifier_network": "none",
+  "verifier_oci_ref": "verifier-006",
+  "verifier_timeout_sec": 1800,
+  "version": "0.2.0"
+}

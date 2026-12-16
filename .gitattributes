@@ -1,0 +1,17 @@
+# Keep the pinned catalogues and runtime commands byte-identical on checkout.
+/manifests/harbor-materials.jsonl text eol=lf
+/manifests/harbor-rc.json text eol=lf
+/manifests/prepare.json text eol=lf
+/manifests/tasks.jsonl text eol=lf
+/templates/harbor_release/** text eol=lf
+/templates/harbor/** text eol=lf
+*.sh text eol=lf
+/data/tasks.csv text eol=lf
+/profiles/*.example text eol=lf
+/tasks/task_*/** text eol=lf
+/scripts/*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.png -text

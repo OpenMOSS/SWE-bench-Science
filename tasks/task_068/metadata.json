@@ -1,0 +1,100 @@
+{
+  "agent_cli": {
+    "claude": "2.1.221",
+    "codex": "0.144.5"
+  },
+  "agent_network": "harbor-inference-only",
+  "agent_timeout_sec": 7200,
+  "base_commit": "a4dde3f93c75dff09e9a1ddaf0db2e54c91ac5e3",
+  "baseline_revision": "4cceca61b257af74c0a819f0a7346b33f5d38b58",
+  "build_directories": [],
+  "citation_groups": 0,
+  "collector_sha256": "862fb86e4ca2b3d331a66d2c6e931daf3c2ad0cf41908bd3b79652d88295e471",
+  "component_licenses": [
+    "GPL with build-tool exceptions"
+  ],
+  "contract_sha256": "f1130e0c9650707e524308f2dc17ee4196a9fbeb085ae43b45f2ab6500667c55",
+  "domain": "genomic-variant-data-semantics",
+  "editable_roots": [
+    "source/"
+  ],
+  "environment_image_digest": "sha256:e5a594f541824560741c19115ba8aaf9e4493b27d10ff836b80f5483f172ce37",
+  "environment_image_id": "sha256:b935c2fea5ad7828c783aa1b4aa6262b0da4e0265c91133b63c6f43bb48bf31d",
+  "environment_oci_ref": "environment-068",
+  "excluded_material_groups": 0,
+  "expected_count": 3,
+  "generated": [
+    "source/config.h",
+    "source/config_vars.h",
+    "source/htscodecs.mk",
+    "source/version.h"
+  ],
+  "gpl_family": false,
+  "harbor_version": "0.28.0",
+  "image_platform": "linux/amd64",
+  "instruction_sha256": "06968204ca3fdaa3328aeeefe77246b526bd5bd67c796ac45c5f58496aa489b0",
+  "language": "c",
+  "license_gate": "restricted-materials",
+  "license_source": "source/LICENSE",
+  "lock_sha256": "ba71d6e8b7fe54d2e0f4fa7a8c0abe9ce2974882ccfe290c50c9350fdc040d35",
+  "material_license": "LicenseRef-HTS-Specifications-No-Redistribution-Grant-Found",
+  "material_license_source": "MATERIALS.json",
+  "material_licenses": [
+    "LicenseRef-HTS-Specifications-No-Redistribution-Grant-Found"
+  ],
+  "material_restricted": true,
+  "materials_gate": true,
+  "materials_manifest_sha256": "13fcfbd176ed192ce2ffb335103fee6c46ad44b07229e012224343927b416602",
+  "materials_provenance": "MATERIALS_LICENSES.md",
+  "offline_profile": "docker-none",
+  "packages_profile": "core",
+  "prebuilt_files": {},
+  "private_suite_sha256": "6fabdc5cbb53958aede203f15ee26a32b6f79ef2fdb76f3d8b53cc13cc8b4184",
+  "profile": "with_auxiliary",
+  "public_file_count": 881,
+  "public_payload_sha256": "6c0e6dd9969b368826ed19db9e6ba2e4bc1e4100399d500eef2accde89ddeec9",
+  "python_version": "3.11",
+  "redistribution_status": "local-inputs-only",
+  "release_hold": "The specifications have separate provenance from HTSlib. Check the original documents before reuse.",
+  "release_id": "068",
+  "report_profile": "isolated-pytest",
+  "repository_url": "https://github.com/samtools/htslib",
+  "resources": {
+    "cpus": 2,
+    "memory_mb": 8192,
+    "storage_mb": 20480
+  },
+  "restricted_license": true,
+  "restricted_reason": "Prepare local copies only after checking the original terms for the VCF specifications.",
+  "runtime": "Docker Compose with Harbor 0.28.0",
+  "sbom_sha256": "6f2338b3dacd964f1b9bd4d97a711a1a37b08e3716d4a8928d22f771729f3328",
+  "science_knowledge_ablation": true,
+  "score_mode": "private_only",
+  "source_build": "",
+  "source_kind": "pinned snapshot or excerpt",
+  "source_license": "MIT (outside cram/) AND BSD-3-Clause (cram/)",
+  "source_test_file_count": 3,
+  "status": "published",
+  "task_path": "tasks/task_068",
+  "terminal_sha256": "788879f45e761119efde5ec1170403feb897ad75125a95f0df9959c3b040689f",
+  "test_inventory_sha256": "77f82233efcc4499ceeb96b6a69f61a018b9d419efa8c847d76952d343f3c904",
+  "title": "Restore biologically consistent retrieval from a VCF archive",
+  "tree": "34955c0a99a6d498beb4e809acb968c87cd5d6a6",
+  "upstream_notices": [
+    {
+      "git_blob": "5d5e5f464e56b951a4a4fbb4f5a24edca47b756c",
+      "local_sha256": "0fcc62aa4ccf2c545941b60fbccefa8e8e4e70495774b243856f9b3e43bc0323",
+      "match": "exact",
+      "path": "source/LICENSE",
+      "sha256": "0fcc62aa4ccf2c545941b60fbccefa8e8e4e70495774b243856f9b3e43bc0323",
+      "size": 3540,
+      "source": "https://github.com/samtools/htslib/blob/a4dde3f93c75dff09e9a1ddaf0db2e54c91ac5e3/LICENSE"
+    }
+  ],
+  "verifier_image_digest": "sha256:f7f54b88db0cd6b2c9fb8b1c3b4a3105b9b8be0988cb75aad3c3f3b0c0df3e66",
+  "verifier_image_id": "sha256:d89d866648eab2848b1be8806970c8285714a9fdbb53ba1404ea05c6bf673529",
+  "verifier_network": "none",
+  "verifier_oci_ref": "verifier-068",
+  "verifier_timeout_sec": 3600,
+  "version": "0.2.0"
+}

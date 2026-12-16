@@ -7,7 +7,33 @@ __pycache__/
 .pytest_cache/
 
 # Generated release output and local source imports.
-/tasks/
+# Only the published task definitions and notices belong in a checkout.
+/tasks/*
+!/tasks/task_[0-9][0-9][0-9]/
+/tasks/task_*/*
+!/tasks/task_*/instruction.md
+!/tasks/task_*/metadata.json
+!/tasks/task_*/task.toml
+!/tasks/task_*/tests/
+!/tasks/task_*/environment/
+/tasks/task_*/tests/*
+!/tasks/task_*/tests/docker-compose.yaml
+/tasks/task_*/environment/*
+!/tasks/task_*/environment/docker-compose.yaml
+!/tasks/task_*/environment/public/
+/tasks/task_*/environment/public/*
+!/tasks/task_*/environment/public/MATERIALS.json
+!/tasks/task_*/environment/public/MATERIALS_LICENSES.md
+!/tasks/task_*/environment/public/fixtures/
+/tasks/task_*/environment/public/fixtures/*
+!/tasks/task_*/environment/public/fixtures/PROVENANCE.md
+/local-inputs/
+/local-sources/
+/internal-119/
+/default-73/
+/review-97/
+*.tar
+*.tar.gz
 build/
 dist/
 staging/
@@ -26,3 +52,11 @@ secrets/
 **/author_notes/
 **/reference_patches/
 *.patch
+
+# Harbor release clients, local model profiles and trial data.
+/.science-clients/
+/.science-trials/
+/.science-bundles/
+/profiles/*.env
+/packets/
+/.venv-harbor/

@@ -10,26 +10,22 @@
   <strong>Leaderboard:</strong> <a href="https://swescience.github.io/">https://swescience.github.io/</a>
 </p>
 
-Scientific software is full of contracts that ordinary code benchmarks rarely expose:
-units, coordinate systems, numerical invariants, file-format semantics, physical
-assumptions, and domain-specific workflows. SWE-bench Science measures whether an agent
-can change a real repository while preserving those contracts.
+Can a coding agent repair scientific software while preserving units, coordinate systems, numerical invariants and physical assumptions?
 
 <p>
   <a href="https://swescience.github.io/"><img src="https://img.shields.io/badge/Leaderboard-0f766e?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Website and leaderboard"></a>
   <a href="https://github.com/OpenMOSS/SWE-bench-Science"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repository"></a>
   <a href="https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science"><img src="https://img.shields.io/badge/Dataset-ffd21e?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face dataset"></a>
-  <a href="https://hub.docker.com/u/kevinxulearning"><img src="https://img.shields.io/badge/Docker_Images-2496ed?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker images"></a>
-  <a href="https://github.com/datacurve-ai/pier"><img src="https://img.shields.io/badge/Pier_Runner-7c3aed?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Pier runner"></a>
-  <a href="https://github.com/harbor-framework/harbor"><img src="https://img.shields.io/badge/Harbor_Format-2563eb?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Harbor format"></a>
+  <a href="https://hub.docker.com/r/kevinxulearning/swe-bench-science"><img src="https://img.shields.io/badge/Docker_Images-2496ed?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker images"></a>
+  <a href="https://github.com/harbor-framework/harbor"><img src="https://img.shields.io/badge/Harbor_0.28.0-2563eb?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Harbor 0.28.0"></a>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/119_tasks-2563eb?style=flat-square" alt="119 tasks">
-  <img src="https://img.shields.io/badge/96_default_tasks-059669?style=flat-square" alt="96 unrestricted tasks">
+  <img src="https://img.shields.io/badge/73_default_tasks-059669?style=flat-square" alt="73 default tasks">
   <img src="https://img.shields.io/badge/20_scientific_domains-0891b2?style=flat-square" alt="20 scientific domains">
   <img src="https://img.shields.io/badge/linux%2Famd64-7c3aed?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="linux amd64">
-  <img src="https://img.shields.io/badge/MIT_license-16a34a?style=flat-square&amp;logo=opensourceinitiative&amp;logoColor=white" alt="MIT license">
+  <img src="https://img.shields.io/badge/MIT_tooling-16a34a?style=flat-square&amp;logo=opensourceinitiative&amp;logoColor=white" alt="MIT licensed runner">
 </p>
 
 </div>
@@ -40,280 +36,118 @@ can change a real repository while preserving those contracts.
   </a>
 </p>
 
-<p align="center"><sub>Pass@1 comparison of coding agents on SWE-bench Science.</sub></p>
+## Release history and reproducibility
 
-## Start Here
+We obtained the results reported in our paper and on the original leaderboard using our internal evaluation pipeline. We subsequently released the v0.1.x public preview to help others evaluate agents and reproduce our experiments.
 
-| I want to... | Go to |
+Version 0.2.0 improves task packaging, verifier reliability, execution isolation, and reproducibility. It retains all 119 tasks and the same [91-task ablation subset](selections/science-91.json), with targeted corrections to task materials and evaluation logic.
+
+Historical results are preserved as originally reported. When reporting new results, please record the release version, the task IDs, and the environment and verifier image digests. See the [release notes and migration guide](RELEASE_NOTES.md) for changes since the preview.
+
+The original preview is archived on the [GitHub v0.1.x branch](https://github.com/OpenMOSS/SWE-bench-Science/tree/v0.1.x) and the [Hugging Face v0.1.x branch](https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science/tree/v0.1.x). For historical runs, use the same version on both platforms.
+
+## Start here
+
+**Release v0.2.0**
+
+This release uses Harbor 0.28.0 with Claude Code 2.1.221 or Codex 0.144.5. Choose **one checkout**. GitHub is the home for the runner, releases, and issues. Hugging Face provides the dataset, task browser, and a runnable snapshot of the same release. Docker Hub supplies the image layers. Public downloads work without signing in.
+
+| Goal | Resource |
 | --- | --- |
-| Explore the benchmark and leaderboard | [swescience.github.io](https://swescience.github.io/) |
-| Browse task metadata and the Dataset Viewer | [SWE-bench Science on Hugging Face](https://huggingface.co/datasets/OpenMOSS-Team/SWE-bench-Science) |
-| Download the immutable task images | [Docker Hub image registry](https://hub.docker.com/u/kevinxulearning) |
-| Run an evaluation | [Quick Start](#quick-start) |
-| Configure a gateway, model, or harness | [Batch runner reference](docs/run-batch.md) |
-| Understand the release architecture | [Architecture](docs/architecture.md) |
-| Inspect the data contract | [Dataset contract](docs/dataset-contract.md) |
-| Verify image/config provenance | [Release provenance](manifests/release_provenance.json) |
+| Read the paper or view published results | [Paper](https://arxiv.org/abs/2608.19799) · [Leaderboard](https://swescience.github.io/) · [Task matrix and traces](https://swescience.github.io/task-matrix/) |
+| Inspect the 119 tasks | [Browse all tasks](data/tasks.md) · [Task table](data/tasks.csv) · [Statistics](data/statistics.md) |
+| Find environment and verifier images | [Docker Hub](https://hub.docker.com/r/kevinxulearning/swe-bench-science/tags) · [Digest references](data/images.csv) |
+| Run a task or batch | [Quick start](#quick-start) · [Provider profiles](docs/harbor-release.md#configure-the-clients) · [Batch guide](docs/run-batch.md) |
+| Understand what gets scored | [Architecture](docs/architecture.md) · [Scoring rules](docs/harbor-release.md#score-status-and-review) |
+| Check materials and reproducibility | [Dataset contract](docs/dataset-contract.md) · [Provenance](manifests/release_provenance.json) · [Notices](NOTICE.md) |
 
-## Why This Benchmark
+The [browsable task index](data/tasks.md) links each title to the task instructions and terms, including when the hosted Dataset Viewer is unavailable.
 
-SWE-bench Science is designed for agents that must do more than produce plausible
-source code. Each task is anchored to a real scientific-computing repository and a
-fixed baseline. Evaluation checks the resulting change in a clean environment with
-programmatic verification.
+## Why this benchmark
 
-- **Scientific contracts:** tasks cover numerical behavior, scientific data models,
-  file formats, geometry, simulation, imaging, spectroscopy, and more.
-- **Repository-level work:** agents navigate existing code, dependencies, tests, and
-  build systems rather than solving isolated functions.
-- **Reproducible execution:** task selections are explicit, image references are pinned
-  by digest, and every run records its configuration.
-- **Harness flexibility:** Codex, Claude Code, mini-swe-agent, and other Pier-supported
-  harnesses are selected at runtime; they are not copied into every task image.
-- **Strict evaluation boundary:** the public release contains no reference-answer patch,
-  private verifier tests, credentials, or agent trajectories.
+Scientific software can run without errors while reporting a result in the wrong units or coordinate system. Each task starts from a fixed scientific repository and a public reproduction. The agent investigates the problem, edits the allowed source files and submits a patch. A separate verifier checks the resulting scientific behavior and software requirements on a fresh baseline.
 
-## Release At A Glance
+The 119 tasks span 20 broad scientific domains. The task table uses more specific field labels. The [91-task comparison](selections/science-91.json) comprises IDs `002–082`, `084`, `086`, `090`, `097–101`, `111` and `114`. This release supplies the with-materials condition for every task. The subset flag identifies membership in the paper's comparison.
 
-| | |
-| --- | --- |
-| Tasks | 119 release tasks, numbered `001` through `119` |
-| Scientific domains | 20 benchmark-level scientific domains |
-| Default selection | 96 tasks without a restricted-license gate |
-| Restricted selection | 23 tasks available through explicit opt-in |
-| Science-knowledge ablation | 91 tasks marked by `science_knowledge_ablation` in `data/tasks.csv` |
-| Runtime images | One environment image and one verifier image per task |
-| Image registry | Docker Hub, immutable `linux/amd64` references |
-| Evaluation runner | [Pier](https://github.com/datacurve-ai/pier), Harbor-compatible |
+## Choose a bundle
 
-The Dataset Viewer exposes `data/tasks.csv` as the `default/test` split. The CSV is the
-canonical table; Hugging Face generates its internal preview representation
-automatically.
+| Layout | Total tasks | Private checks | In the 91-task subset | What it adds |
+| --- | ---: | ---: | ---: | --- |
+| `default-73` | 73 | 943 | 55 | Default selection |
+| `review-97` | 97 | 1,153 | 73 | 24 additional prebuilt pairs requiring license review |
+| `review-97` with `local-inputs` | 119 | 1,405 | 91 | 22 tasks assembled with additional upstream files |
 
-## Architecture
+The 97 prebuilt pairs include the 73 default tasks. The remaining [22 tasks](selections/local-22.json) require local assembly. Of the preview's 96 default tasks, 73 remain in the default set, 10 require a license opt-in, and 13 require local assembly. [Reuse the 96 preview IDs](RELEASE_NOTES.md#prepare-the-same-96-task-ids-as-the-preview) to keep the selection fixed across versions.
 
-```mermaid
-flowchart LR
-    A["Hugging Face dataset"] --> B["Materialize an explicit selection"]
-    B --> C["Task bundle<br/>local task.toml"]
-    C --> D["Docker Hub<br/>environment image"]
-    C --> E["Pier installs<br/>selected harness"]
-    D --> F["Agent trial"]
-    E --> F
-    F --> G["model.patch"]
-    G --> H["Docker Hub<br/>verifier image"]
-    H --> I["Clean rebuild<br/>and programmatic tests"]
-    I --> J["summary.json<br/>summary.csv"]
+## Quick start
+
+Use a dedicated Linux x86-64 host with CPython 3.12, Docker, Compose and Buildx. Live runs require the [kernel support for Harbor networking](docs/harbor-release.md#host-and-images). The following commands retrieve and prepare task 001 without calling a model.
+
+```bash
+git clone https://github.com/OpenMOSS/SWE-bench-Science.git
+cd SWE-bench-Science
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-harbor.txt
+python -m pip check
+python scripts/check_catalogue.py
+python scripts/fetch_bundle.py --tasks 001
+export BUNDLE="$PWD/.science-bundles/default-73"
+python scripts/science_release.py check --bundle "$BUNDLE" --tasks 001
+python scripts/science_release.py prepare --bundle "$BUNDLE" --tasks 001 \
+  --out .science-trials/inspect-001
 ```
 
-Every task has two published image roles:
+If you already downloaded this repository from Hugging Face, start at the virtual environment step in its root. The downloader supports anonymous pulls. If you reach Docker Hub rate limits, run `docker login` or set `DOCKERHUB_USERNAME` and a read-only `DOCKERHUB_TOKEN`. Keep credentials outside the repository. Repeat a download command to resume. If a proxy slows large layers, try `--workers 2 --segments 8` for parallel byte ranges. The runner validates manifests, files and layer digests before use.
 
-| Role | Contains | Published |
-| --- | --- | --- |
-| Environment | Baseline source, public fixtures, dependencies, compilers, and tools | Docker Hub, pinned by digest |
-| Verifier | Clean evaluation environment, held-out tests, and grader | Docker Hub, pinned by digest |
+### Download more tasks
 
-Pier creates the ephemeral agent-enabled environment for a trial. The harness is a
-runtime choice, not a third per-task image family. For compiled projects, the verifier
-applies the candidate patch to a clean baseline and rebuilds the project before scoring.
+```bash
+# Complete the default bundle and check all 146 images.
+python scripts/fetch_bundle.py
+python scripts/science_release.py check --bundle "$BUNDLE"
+python scripts/science_release.py list --bundle "$BUNDLE"
+```
 
-## Quick Start
+For the full catalogue, review [source terms](NOTICE.md) and the [material guide](docs/harbor-release.md#selection-and-materials) before using the additional selection. The extension supplies the reusable components and assembly recipe. It excludes the separate original inputs. Only `prepare` can retrieve those inputs for the requested tasks.
 
-The runtime release is distributed through Hugging Face and Docker Hub. A GitHub clone
-is useful for documentation and source inspection, but evaluation runs from the
-downloaded dataset bundle.
+```bash
+python scripts/fetch_bundle.py --layout review-97 --allow-restricted-licenses --with-local-inputs
+export BUNDLE="$PWD/.science-bundles/review-97"
+python scripts/science_release.py list --bundle "$BUNDLE"
+python scripts/release_licenses.py --task 019
+```
 
-You need Python 3.12+, Docker Desktop or Docker Engine with `linux/amd64` support,
-and `uv` (or another Python environment manager). Apple Silicon hosts are supported
-through Docker Desktop's amd64 emulation.
+For a selected task, run `prepare` first without additional flags to see any applicable requirements. The runner prints an `INFO` message and exits before fetching files when an option is missing. Use `--authorized` for 019 only after confirming permission. For other opt-in tasks use `--allow-restricted-licenses` after reviewing the terms. Neither flag grants rights. See [preparing from local originals](docs/harbor-release.md#prepare-from-local-originals) for an offline alternative.
 
-Use Docker Engine 28+ for the benchmark's enforced offline network policy. The
-batch runner connects agents only to an isolated internal network and permits
-inference through an allowlisted proxy; verifiers run without network access.
-See [offline network isolation](docs/run-batch.md#offline-network-isolation).
+## Run an agent
 
-### 1. Install the runner
+The examples below assume task 001 is available in `$BUNDLE`. Choose one client. Copy its [profile template](profiles/) outside your checkout and set the model, endpoint, credential and effort as described in the [configuration guide](docs/harbor-release.md#configure-the-clients). Live execution may incur provider charges. Each run requires a fresh output path.
 
-~~~bash
-python3.12 -m pip install "huggingface_hub[cli]"
-uv tool install --python 3.12 "datacurve-pier==0.3.0"
-docker login
-~~~
+### Claude Code
 
-### 2. Download the release
+```bash
+python scripts/agent_clients.py claude
+python scripts/science_release.py run --bundle "$BUNDLE" --tasks 001 \
+  --agent claude --env-file "$HOME/.config/swe-science/claude.env" \
+  --out .science-trials/claude-001
+```
 
-~~~bash
-mkdir swe-bench-science
-cd swe-bench-science
+### Codex
 
-hf auth login
-hf download OpenMOSS-Team/SWE-bench-Science \
-  --repo-type dataset \
-  --local-dir .
-~~~
+```bash
+python scripts/agent_clients.py codex
+python scripts/science_release.py run --bundle "$BUNDLE" --tasks 001 \
+  --agent codex --env-file "$HOME/.config/swe-science/codex.env" \
+  --out .science-trials/codex-001
+```
 
-### 3. Materialize tasks
+## Results and reproducibility
 
-~~~bash
-# Default selection: 96 unrestricted-license tasks.
-python3 scripts/materialize.py \
-  --output tasks-selected \
-  --force
+Inspect `summary.json` and each trial's verifier report. A score of 1 requires every private check to pass. Public checks are diagnostic. Keep raw trials private and retain the original patch for [regrading](docs/harbor-release.md#running-and-regrading). Compare runs using matching tasks, client settings, time budgets and image digests. Published historical scores retain their original evaluator versions.
 
-# Or select one task, comma-separated IDs, and inclusive ranges.
-python3 scripts/materialize.py \
-  --task-id 002,005-007 \
-  --output tasks-selected-small \
-  --force
-~~~
+The [release checklist](docs/release-checklist.md) records how to confirm the catalogue, verify a bundle and check a run. Please report reproducibility problems through [GitHub Issues](https://github.com/OpenMOSS/SWE-bench-Science/issues) with task IDs, release version and redacted diagnostics. Keep answer patches, credentials and detailed verification findings out of public issue reports.
 
-The materializer writes `selection.json` with the exact task IDs used for the run.
+## Data, licensing and attribution
 
-### 4. Run an infrastructure smoke
-
-This checks task images, Pier wiring, verifier collection, and result paths without a
-model call:
-
-~~~bash
-python3 scripts/run_batch.py \
-  --path tasks-selected-small \
-  --agent nop \
-  --n-concurrent 1 \
-  --n-attempts 1 \
-  --jobs-dir jobs \
-  --job-name smoke
-~~~
-
-### 5. Run an agent
-
-~~~bash
-python3 scripts/run_batch.py \
-  --path tasks-selected-small \
-  --agent codex \
-  --env-file ~/.config/swe-bench-science/codex.env \
-  --n-concurrent 2 \
-  --n-attempts 1 \
-  --jobs-dir jobs \
-  --job-name codex-small
-~~~
-
-For Claude Code or mini-swe-agent, change `--agent` and provide the corresponding
-profile and `--model`. For an approximately 120-second agent-stage smoke, add
-`--agent-timeout-multiplier 0.0223`; for an approximately 30-second smoke, use
-`--agent-timeout-multiplier 0.0055556`. Verifier and native-build timeouts remain
-independent. The pinned `datacurve-pier==0.3.0` release requires Python 3.12+.
-
-## Provider Profiles
-
-Keep credentials outside the checkout and image build contexts:
-
-~~~bash
-mkdir -p ~/.config/swe-bench-science
-cp profiles/codex.env.example ~/.config/swe-bench-science/codex.env
-cp profiles/claude.env.example ~/.config/swe-bench-science/claude.env
-cp profiles/mini-swe-agent.env.example ~/.config/swe-bench-science/mini-swe-agent.env
-chmod 600 ~/.config/swe-bench-science/*.env
-~~~
-
-For Codex and OpenAI-compatible gateways, the profile supports:
-
-~~~dotenv
-MODEL=gpt-5
-OPENAI_API_KEY=replace-with-your-key
-CODEX_BASE_URL=https://gateway.example.edu/v1
-CODEX_WIRE_API=responses
-CODEX_VERSION=latest
-CODEX_REASONING_EFFORT=high
-~~~
-
-`CODEX_BASE_URL` selects the model gateway. `CODEX_WIRE_API` accepts `responses` or
-`chat`. Network proxies are separate and use standard `HTTP_PROXY`, `HTTPS_PROXY`,
-and `NO_PROXY` variables. See the [batch runner reference](docs/run-batch.md) for
-Claude Code, mini-swe-agent, custom headers, extra agent variables, retries, dry runs,
-and the full option table.
-
-## Restricted Licenses
-
-The default materialization excludes tasks that require an explicit license decision.
-To include the 23 restricted rows:
-
-~~~bash
-python3 scripts/materialize.py \
-  --allow-restricted-licenses \
-  --output tasks-selected-all \
-  --force
-~~~
-
-The GPL/LGPL/AGPL-family rows are `003, 020, 021, 023, 032, 057, 066, 074, 075, 082,
-083, 084, 085, 096, 097, 098, 100, 118`. Other restricted rows are `019`, `026`,
-`035`, `101`, and `102`. The gate is named `--allow-restricted-licenses`; there
-is no `--allow-GPL` compatibility option.
-
-The 91-task science-knowledge ablation selection is:
-
-~~~bash
-python3 scripts/materialize.py \
-  --task-id 002-082,084,086,090,097-101,111,114 \
-  --allow-restricted-licenses \
-  --output tasks-science-knowledge-ablation \
-  --force
-~~~
-
-## Results And Reproducibility
-
-The wrapper records selected task IDs, a selection hash, image references, platform,
-Pier version, agent/model settings, and a redacted command in `batch-run.json`.
-
-Evaluation output is written under the chosen jobs directory:
-
-~~~text
-jobs/<job-name>/result.json
-jobs/<job-name>/summary.json
-jobs/<job-name>/summary.csv
-jobs/<job-name>/<task>__<trial>/verifier/reward.json
-jobs/<job-name>/<task>__<trial>/verifier/ctrf.json
-jobs/<job-name>/<task>__<trial>/verifier/test-stdout.txt
-~~~
-
-Use `pier view jobs` for trajectories. When diagnosing a result, inspect
-`result.json`, `reward.json`, and `test-stdout.txt` together. The summary CSV is the
-convenient per-task result table for downstream analysis.
-
-## Data, Licensing, And Attribution
-
-The benchmark release does not include reference-answer patches, credentials, agent
-trajectories, or private verifier tests. The project tooling and release metadata use
-the repository's [MIT license](LICENSE). Task source, papers, figures, fixtures, and
-other third-party materials retain their upstream licenses; audited notices are
-included where applicable in [NOTICE.md](NOTICE.md) and the task bundles.
-
-The GitHub repository, Hugging Face dataset, and Docker Hub images are complementary:
-
-- **GitHub** provides the public release documentation, architecture, tooling, and
-  audit records.
-- **Hugging Face** provides the task table, selections, thin task bundles, and runtime
-  tools used to materialize an evaluation.
-- **Docker Hub** provides the immutable per-task environment and verifier images.
-
-After download, evaluation uses the local task bundle and Docker Hub digests recorded
-in `task.toml`; it does not fetch task definitions from GitHub at runtime.
-
-## Documentation
-
-- [Project website and leaderboard](https://swescience.github.io/)
-- [Architecture and runtime model](docs/architecture.md)
-- [Batch runner and provider reference](docs/run-batch.md)
-- [Dataset and field contract](docs/dataset-contract.md)
-- [Release verification checklist](docs/release-checklist.md)
-- [Hugging Face dataset card](huggingface/README.md)
-- [Material attribution notices](NOTICE.md)
-
-## Contributing And Support
-
-Bug reports, reproducibility issues, and task-quality reports are welcome through
-[GitHub Issues](https://github.com/OpenMOSS/SWE-bench-Science/issues). Please include
-the task ID, commit or dataset revision, harness/model configuration, platform, and
-the relevant redacted summary or verifier output.
-
-For benchmark context, published scores, and the current leaderboard, visit
-[swescience.github.io](https://swescience.github.io/).
+The [MIT license](LICENSE) covers project-owned tooling and documentation. Task snapshots, papers, fixtures and dependencies retain their own terms. See [NOTICE.md](NOTICE.md) and each task's material records. The solver has no access to held-out checks during standard evaluation. Recipients of a verifier image can inspect it. Reference patches, raw trajectories and maintainer-only records are excluded from the distribution.

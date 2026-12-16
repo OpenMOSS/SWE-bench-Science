@@ -1,0 +1,108 @@
+{
+  "agent_cli": {
+    "claude": "2.1.221",
+    "codex": "0.144.5"
+  },
+  "agent_network": "harbor-inference-only",
+  "agent_timeout_sec": 7200,
+  "base_commit": "5f57b6408864caab207c28f773a14c6261689abe",
+  "baseline_revision": "425023ec0173c3ad1db68800e70b85493c38b64b",
+  "build_directories": [],
+  "citation_groups": 1,
+  "collector_sha256": "75171076f2748acada2f0fbd839e352d2561bf13c64f4d793302b1e023bde6ca",
+  "component_licenses": [
+    "MPL-2.0"
+  ],
+  "contract_sha256": "ad8b78cb557758bf39791c70daf8b4b8a290fb65875cb69ac8399132dc34def4",
+  "domain": "convex-optimization-parametric-workflows",
+  "editable_roots": [
+    "source/"
+  ],
+  "environment_image_digest": "sha256:caaa6de3baa69ec29d334b9dc476e44a84cb4105d65a686b45a2061b684c6527",
+  "environment_image_id": "sha256:99d5a38a642c5a8d08aa0aed82260b0c9ba51d58564e1271536818fe9c063589",
+  "environment_oci_ref": "environment-076",
+  "excluded_material_groups": 0,
+  "expected_count": 7,
+  "generated": [
+    "source/cvxpy/version.py"
+  ],
+  "gpl_family": false,
+  "harbor_version": "0.28.0",
+  "image_platform": "linux/amd64",
+  "instruction_sha256": "6abd1a92c216a1db62293b2e0420f02961d7e7d78a8d20c6de68da62d0cff1c0",
+  "language": "python",
+  "license_gate": "none",
+  "license_source": "source/LICENSE; source/cvxpy/reductions/dqcp2dcp/__init__.py",
+  "lock_sha256": "1db9d79e6e81646651b32f6b460d04af56ce5e9890e5e373341778aa32a88d7d",
+  "material_license": "",
+  "material_license_source": "MATERIALS.json",
+  "material_licenses": [],
+  "material_restricted": false,
+  "materials_gate": false,
+  "materials_manifest_sha256": "63d7d320687563df4b953a1da2ce4f7a12593437ef0eb7862364a50246178d87",
+  "materials_provenance": "MATERIALS_LICENSES.md",
+  "offline_profile": "docker-none",
+  "packages_profile": "core",
+  "prebuilt_files": {
+    "source/_cvxcore.cpython-312-x86_64-linux-gnu.so": "388f994d605ec702fd0bd3be54dd6ae80dda5ccf38295f4472c675794d7c967e",
+    "source/_cvxpy_sparsecholesky.cpython-312-x86_64-linux-gnu.so": "b48c21afc3417d18261f050ade90599e986984f5044fa646174aecd371f96eb0",
+    "source/cvxpy/version.py": "8bea9a07b23f8bea48a6f55d1eaebd1c06721695d513b38ede09fe12e04d5a64"
+  },
+  "private_suite_sha256": "89dfb9289ce2c6ebabc4d1cf74cf6be9faf64f0af9e5dd7c22fd4762b6038d11",
+  "profile": "with_auxiliary",
+  "public_file_count": 753,
+  "public_payload_sha256": "bc246f2d3068c8e0850d3bde8ec92bb727e14f929d6612d9a61ee94d3e5679a4",
+  "python_version": "3.12",
+  "redistribution_status": "standard",
+  "release_hold": "",
+  "release_id": "076",
+  "report_profile": "isolated-pytest",
+  "repository_url": "https://github.com/cvxpy/cvxpy",
+  "resources": {
+    "cpus": 2,
+    "memory_mb": 8192,
+    "storage_mb": 20480
+  },
+  "restricted_license": false,
+  "restricted_reason": "",
+  "runtime": "Docker Compose with Harbor 0.28.0",
+  "sbom_sha256": "5cd842011c2623fea84078c8f5d33d16d5cdf2d2a6b5e662b6cc56f4d1b30f29",
+  "science_knowledge_ablation": true,
+  "score_mode": "private_only",
+  "source_build": "python_setup",
+  "source_kind": "pinned snapshot or excerpt",
+  "source_license": "Apache-2.0",
+  "source_test_file_count": 4,
+  "status": "published",
+  "task_path": "tasks/task_076",
+  "terminal_sha256": "788879f45e761119efde5ec1170403feb897ad75125a95f0df9959c3b040689f",
+  "test_inventory_sha256": "3b40da6f81cde14a32d2f2165568c560d124f382e6177b0527b5f3024f477641",
+  "title": "Repair a batched parametric tracking workflow",
+  "tree": "015f8df1da5c7fc68fc70a58798631a05d594c3b",
+  "upstream_notices": [
+    {
+      "git_blob": "c645dd504bb06a148af455715109bb744317340c",
+      "local_sha256": "94d81cb282da837f4ace0df08b52fd1c72e07da9efb52e5aa6d556a5cea5286f",
+      "match": "exact",
+      "path": "source/LICENSE",
+      "sha256": "94d81cb282da837f4ace0df08b52fd1c72e07da9efb52e5aa6d556a5cea5286f",
+      "size": 11344,
+      "source": "https://github.com/cvxpy/cvxpy/blob/5f57b6408864caab207c28f773a14c6261689abe/LICENSE"
+    },
+    {
+      "git_blob": "358cf6a01d9856af0f66b5a09d81d30b0e32c137",
+      "local_sha256": "5abb89525b8815aec5c18fff7e69af109a26efa76688bb15f9beee566ade0477",
+      "match": "exact",
+      "path": "source/cvxpy/reductions/dqcp2dcp/__init__.py",
+      "sha256": "5abb89525b8815aec5c18fff7e69af109a26efa76688bb15f9beee566ade0477",
+      "size": 562,
+      "source": "https://github.com/cvxpy/cvxpy/blob/5f57b6408864caab207c28f773a14c6261689abe/copyright.txt"
+    }
+  ],
+  "verifier_image_digest": "sha256:d97a9573fae06914556fc0247950b1b20c1e64a792649392803cda453114b78b",
+  "verifier_image_id": "sha256:d73938b32aa58ca4cebaed461273fb7cdbd3363d68511aa8227297c8b53b16ac",
+  "verifier_network": "none",
+  "verifier_oci_ref": "verifier-076",
+  "verifier_timeout_sec": 1800,
+  "version": "0.2.0"
+}

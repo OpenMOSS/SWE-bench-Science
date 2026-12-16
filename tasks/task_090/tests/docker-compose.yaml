@@ -1,0 +1,23 @@
+{
+  "services": {
+    "main": {
+      "cap_add": [
+        "CHOWN",
+        "DAC_OVERRIDE",
+        "FOWNER",
+        "SETGID",
+        "SETUID",
+        "KILL"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "network_mode": "none",
+      "pids_limit": 384,
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ]
+    }
+  }
+}

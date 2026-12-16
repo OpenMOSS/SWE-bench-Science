@@ -1,0 +1,99 @@
+{
+  "agent_cli": {
+    "claude": "2.1.221",
+    "codex": "0.144.5"
+  },
+  "agent_network": "harbor-inference-only",
+  "agent_timeout_sec": 7200,
+  "base_commit": "f8c3b8aa5473e078f91c86dcee7340eb9ed3eb97",
+  "baseline_revision": "bde49d1dbb9370070e78a6323e383c77fbeab8b7",
+  "build_directories": [],
+  "citation_groups": 0,
+  "collector_sha256": "2d189f39f9f140efaa89e17ad5fa6efcc7aeba239bdb02699fec029eb9785e0c",
+  "component_licenses": [],
+  "contract_sha256": "ed94f3776def33ad498b792a4af9fecb6cfcec96ec9591bf7c30c5626757f395",
+  "domain": "structural-biology-pdbx-macromolecular-connectivity",
+  "editable_roots": [
+    "source/"
+  ],
+  "environment_image_digest": "sha256:929fadf6193a7938727138728c3d9add54a8d5df283f685b912318f9d82ffe03",
+  "environment_image_id": "sha256:5beae87859802ec16c853af8d0ee4b7a287099ec68b052c702bb53d99e377f9e",
+  "environment_oci_ref": "environment-073",
+  "excluded_material_groups": 0,
+  "expected_count": 6,
+  "generated": [
+    "source/src/biotite/sequence/codec.c",
+    "source/src/biotite/structure/bonds.c"
+  ],
+  "gpl_family": false,
+  "harbor_version": "0.28.0",
+  "image_platform": "linux/amd64",
+  "instruction_sha256": "5e3fa0ac9fb24b3af150d6a7794e375316b05c4c148e701a2897913dd7f06a95",
+  "language": "python",
+  "license_gate": "none",
+  "license_source": "source/LICENSE.rst",
+  "lock_sha256": "5eca25d95ef51a39f07349aea032fdd19d9fab3e02b1fcd11b47a4d3d3376d89",
+  "material_license": "CC0-1.0",
+  "material_license_source": "MATERIALS.json",
+  "material_licenses": [
+    "CC0-1.0"
+  ],
+  "material_restricted": false,
+  "materials_gate": false,
+  "materials_manifest_sha256": "a15ed0f78b1199c54c7567b93ba6c14739c70319b8275af64e9a7d9488f05a5b",
+  "materials_provenance": "MATERIALS_LICENSES.md",
+  "offline_profile": "docker-none",
+  "packages_profile": "core",
+  "prebuilt_files": {
+    "source/src/biotite/sequence/codec.cpython-311-x86_64-linux-gnu.so": "01508233588c541f31166e27b054e11c9e521c6d6ccb05026f5ce1ca7432374d",
+    "source/src/biotite/structure/bonds.cpython-311-x86_64-linux-gnu.so": "8fd21f6e86b2b659a0f7a75977f977a1be21f0c1015243787caecb1c97f1b4f2"
+  },
+  "private_suite_sha256": "093625a4043dee490dd34e0d6b869714a529a60474d32385e2f52faf60fa9826",
+  "profile": "with_auxiliary",
+  "public_file_count": 347,
+  "public_payload_sha256": "5ca62d4a10fead46fbf1ac235934d560d351c6313c4c26e36877e6902f6533bb",
+  "python_version": "3.11",
+  "redistribution_status": "standard",
+  "release_hold": "",
+  "release_id": "073",
+  "report_profile": "isolated-pytest",
+  "repository_url": "https://github.com/biotite-dev/biotite",
+  "resources": {
+    "cpus": 2,
+    "memory_mb": 8192,
+    "storage_mb": 20480
+  },
+  "restricted_license": false,
+  "restricted_reason": "",
+  "runtime": "Docker Compose with Harbor 0.28.0",
+  "sbom_sha256": "06c55164722a12f6579190987b8edf0b8c2fec4c979a3bb3703b4aef08c1cee7",
+  "science_knowledge_ablation": true,
+  "score_mode": "private_only",
+  "source_build": "python_setup",
+  "source_kind": "pinned snapshot or excerpt",
+  "source_license": "BSD-3-Clause",
+  "source_test_file_count": 1,
+  "status": "published",
+  "task_path": "tasks/task_073",
+  "terminal_sha256": "788879f45e761119efde5ec1170403feb897ad75125a95f0df9959c3b040689f",
+  "test_inventory_sha256": "487f8eed918a065565b24e96cbcdc2a655e1cea2cbcafd7e486bf9a6c7dca51f",
+  "title": "Repair inconsistent alternate-conformer structure connectivity",
+  "tree": "6182f4291bdf07a9851325edf240c49fa1014548",
+  "upstream_notices": [
+    {
+      "git_blob": "71ed97bbe0777a324adf63335e03a8340402caa3",
+      "local_sha256": "66e350b81eb90f17f4ac307fe4bc6f038495409056c51672bdb8dbbc4f803d66",
+      "match": "exact",
+      "path": "source/LICENSE.rst",
+      "sha256": "66e350b81eb90f17f4ac307fe4bc6f038495409056c51672bdb8dbbc4f803d66",
+      "size": 1534,
+      "source": "https://github.com/biotite-dev/biotite/blob/f8c3b8aa5473e078f91c86dcee7340eb9ed3eb97/LICENSE.rst"
+    }
+  ],
+  "verifier_image_digest": "sha256:c3d41ad780e990f6fd0ade7a0186904f511a215495016e93fa0c7c507546e93a",
+  "verifier_image_id": "sha256:d92b4ff4f683dfb5a08c52c141bc1b1fe1cea78ae6250b90f522a1a4423ec842",
+  "verifier_network": "none",
+  "verifier_oci_ref": "verifier-073",
+  "verifier_timeout_sec": 1800,
+  "version": "0.2.0"
+}

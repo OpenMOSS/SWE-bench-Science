@@ -1,0 +1,19 @@
+{
+  "services": {
+    "main": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "environment": {
+        "ASCIINEMA_CONFIG_HOME": "/etc/asciinema",
+        "ASCIINEMA_INSTALL_ID": "offline"
+      },
+      "network_mode": "none",
+      "pids_limit": 384,
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ]
+    }
+  }
+}
